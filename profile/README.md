@@ -11,12 +11,7 @@ where design meets code. Bespoke, digital-first, and made to perform.
 - **Product** — UI/UX for web and apps
 - **Digital experiences** — websites, interactive pieces, campaigns
 - **Creative tech** — tools, prototypes and experiments built in-house
-
-### What lives here
-
-Open-source bits, internal tools and experiments from the studio.
-Some are polished, some are works in progress — all of them are things we use.
-
+  
 ---
 
 [out-of-ram.com](https://out-of-ram.com) · [Instagram](https://instagram.com/outof.ram)
