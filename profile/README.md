@@ -1,6 +1,6 @@
 # Out of RAM
 
-**Design, branding & creative tech studio — Barcelona.**
+**Design, branding & creative tech studio**
 
 We build brand identities, digital products and experiences that live
 where design meets code. Bespoke, digital-first, and made to perform.
