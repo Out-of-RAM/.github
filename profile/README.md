@@ -14,6 +14,6 @@ where design meets code. Bespoke, digital-first, and made to perform.
   
 ---
 
-[out-of-ram.com](https://out-of-ram.com) · [Instagram](https://instagram.com/outof.ram)
+[outofram.studio](https://outofram.studio) · [Instagram](https://instagram.com/outofram.studio)
 
 <sub>Part of RAMEN Production House · Barcelona</sub>
